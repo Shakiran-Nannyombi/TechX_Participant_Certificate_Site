@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TechX Uganda 2026 Participant Certificate</title>
+<style>
+@font-face{font-family:Mont;font-weight:400;src:url(assets/fonts/montserrat-400.woff2)}
+@font-face{font-family:Mont;font-weight:500;src:url(assets/fonts/montserrat-500.woff2)}
+@font-face{font-family:Mont;font-weight:600;src:url(assets/fonts/montserrat-600.woff2)}
+@font-face{font-family:Mont;font-weight:700;src:url(assets/fonts/montserrat-700.woff2)}
+@font-face{font-family:Rainbow;src:url(assets/fonts/rainbow.woff2)}
+*{box-sizing:border-box}
+body{margin:0;font-family:Mont,Arial,sans-serif;background:#07131D;color:#fff}
+header{padding:22px 20px 6px;text-align:center}
+h1{margin:0;font-size:22px;font-weight:700}
+h1 span{color:#F59E1B}
+p.s{margin:6px 0 0;color:#b8c4cf;font-size:14px}
+main{max-width:860px;margin:18px auto 40px;padding:0 16px;display:grid;gap:18px}
+.card{background:#0e2433;border-radius:14px;padding:18px}
+.card h2{margin:0 0 4px;font-size:16px}
+.card .sub{margin:0 0 14px;font-size:13px;color:#8ea3b5}
+label,.lab{display:block;font-size:13px;font-weight:600;margin:14px 0 6px;color:#F59E1B}
+input[type=text],select,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid #2a4a63;background:#07131D;color:#fff;font:600 15px Mont,Arial}
+textarea{min-height:84px;resize:vertical;font-weight:500}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;font-size:14px;font-weight:500;color:#fff;margin:0;padding:10px 12px;border:1px solid #2a4a63;border-radius:10px;cursor:pointer}
+.opt input{margin-top:3px;accent-color:#F59E1B}
+.stars{display:flex;gap:6px}
+.stars button{background:#07131D;border:1px solid #2a4a63;color:#8ea3b5;width:48px;height:48px;border-radius:10px;font:700 18px Mont,Arial;cursor:pointer}
+.stars button.on{background:#F59E1B;color:#07131D;border-color:#F59E1B}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.row{grid-template-columns:1fr}}
+button.main{margin-top:18px;padding:13px 20px;border:0;border-radius:10px;font:700 15px Mont,Arial;cursor:pointer;background:#F59E1B;color:#07131D}
+button.alt{background:#034783;color:#fff}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.err{color:#ff9d8a;font-size:13px;margin-top:10px;min-height:18px}
+.note{font-size:12px;color:#8ea3b5;margin-top:10px}
+canvas{width:100%;height:auto;background:#fff;border-radius:8px;display:block}
+.hp{position:absolute;left:-9999px}
+.ok{background:#12372a;color:#b9f3d2;border-radius:10px;padding:10px 14px;font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+</style></head><body>
+<header><h1>TechX Uganda 2026 <span>Participant Certificate</span></h1>
+<p class="s">Share your feedback, then download your certificate.</p></header>
+<main>
+<section class="card" id="formCard">
+<h2>Step 1: Tell us how it went</h2>
+<p class="sub">It takes about a minute. Your certificate unlocks as soon as you submit.</p>
+<form id="f" novalidate>
+<label for="name">Your full name (as it should appear on the certificate)</label>
+<input type="text" id="name" maxlength="40" placeholder="e.g. Nakato Grace" autocomplete="name">
+<div class="row">
+<div><label for="inst">University or organisation</label><input type="text" id="inst" maxlength="60" placeholder="e.g. Makerere University"></div>
+<div><label for="ieee">Are you an IEEE member?</label><select id="ieee"><option value="">Choose</option><option>Yes</option><option>No</option></select></div>
+</div>
+<div class="lab">What did you take part in?</div>
+<div class="opts" id="att">
+<label class="opt"><input type="checkbox" value="tree"> Tree Planting, Thursday 10 December</label>
+<label class="opt"><input type="checkbox" value="hack"> Sustainability Hackathon, Friday 11 December</label>
+<label class="opt"><input type="checkbox" value="dday"> D-Day, Saturday 12 December</label>
+</div>
+<div class="lab">Overall, how was TechX Uganda 2026?</div>
+<div class="stars" id="stars"></div>
+<label for="val">What was most valuable to you?</label>
+<select id="val"><option value="">Choose</option><option>Keynote talks</option><option>Sustainability Hackathon</option><option>Nano Mentoring</option><option>Zindi showcase</option><option>Kahoot and engagement</option><option>Tree planting</option><option>Networking</option></select>
+<label for="imp">What should we improve next time?</label>
+<textarea id="imp" maxlength="600" placeholder="Be honest. It helps us."></textarea>
+<label for="again">Would you attend TechX Uganda again?</label>
+<select id="again"><option value="">Choose</option><option>Yes</option><option>Maybe</option><option>No</option></select>
+<label class="opt" style="margin-top:14px"><input type="checkbox" id="quote"> You may quote my feedback anonymously in reports.</label>
+<input class="hp" id="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="err" id="err"></div>
+<button class="main" type="submit" id="sub">Submit feedback and get my certificate</button>
+</form>
+</section>
+<section id="certCard" hidden>
+<div class="card">
+<div class="ok" id="okmsg">Thank you for your feedback!</div>
+<div class="btns" style="margin-top:14px"><button class="main" style="margin:0" id="png">Download PNG</button><button class="main alt" style="margin:0" id="pdf">Download PDF</button></div>
+<div class="note">Check the spelling of your name before downloading. The certificate is made on your device.</div>
+</div>
+<div class="card" style="margin-top:18px"><canvas id="c" width="3125" height="2210"></canvas></div>
+</section>
+</main>
+<script src="assets/jspdf.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body></html>
