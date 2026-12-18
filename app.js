@@ -27,8 +27,8 @@ function draw(){
   const name=(certName||'Your Name').toUpperCase();
   ctx.textAlign='center';ctx.textBaseline='alphabetic';ctx.fillStyle=DARK;
   const nx=1150*k,maxN=1500*k;
-  const ns=fit(name,s=>s+'px Rainbow',maxN,240*k,90*k);
-  ctx.font=ns+'px Rainbow';ctx.fillText(name,nx,880*k);
+  const ns=fit(name,s=>s+'px Julietta',maxN,240*k,90*k);
+  ctx.font=ns+'px Julietta';ctx.fillText(name,nx,880*k);
   const size=37*k,parts=[];
   const add=(s,b)=>s.split(' ').forEach(w=>w&&parts.push({t:w,b}));
   const list=joinList((certAtt.length?certAtt:['tree','hack','dday']).map(a=>ATT[a]));
@@ -47,7 +47,7 @@ function draw(){
     y+=56*k;
   }
 }
-const ready=Promise.all([base.decode().catch(()=>{}),document.fonts.load('700 40px Mont'),document.fonts.load('500 40px Mont'),document.fonts.load('40px Rainbow')]);
+const ready=Promise.all([base.decode().catch(()=>{}),document.fonts.load('700 40px Mont'),document.fonts.load('500 40px Mont'),document.fonts.load('40px Julietta')]);
 function show(){$('formCard').hidden=true;$('certCard').hidden=false;ready.then(draw);window.scrollTo(0,0)}
 // returning visitor
 try{const s=JSON.parse(localStorage.getItem('techx_cert')||'null');if(s&&s.name){certName=s.name;certAtt=s.att||[];show()}}catch(e){}
