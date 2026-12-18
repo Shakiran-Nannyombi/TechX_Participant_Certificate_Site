@@ -9,37 +9,39 @@
 @font-face{font-family:Mont;font-weight:700;src:url(assets/fonts/montserrat-700.woff2)}
 @font-face{font-family:Rainbow;src:url(assets/fonts/rainbow.woff2)}
 *{box-sizing:border-box}
-body{margin:0;font-family:Mont,Arial,sans-serif;background:#07131D;color:#fff}
+body{margin:0;font-family:Mont,Arial,sans-serif;background:#00458A;color:#102033;color-scheme:light}
 header{padding:22px 20px 6px;text-align:center}
-h1{margin:0;font-size:22px;font-weight:700}
-h1 span{color:#F59E1B}
-p.s{margin:6px 0 0;color:#b8c4cf;font-size:14px}
+h1{margin:0;font-size:22px;font-weight:700;color:#fff}
+h1 span{color:#F09818}
+.logo{display:block;width:min(240px,70vw);height:auto;margin:0 auto 12px}
+p.s{margin:6px 0 0;color:#D6E4F2;font-size:14px}
 main{max-width:860px;margin:18px auto 40px;padding:0 16px;display:grid;gap:18px}
-.card{background:#0e2433;border-radius:14px;padding:18px}
-.card h2{margin:0 0 4px;font-size:16px}
-.card .sub{margin:0 0 14px;font-size:13px;color:#8ea3b5}
-label,.lab{display:block;font-size:13px;font-weight:600;margin:14px 0 6px;color:#F59E1B}
-input[type=text],select,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid #2a4a63;background:#07131D;color:#fff;font:600 15px Mont,Arial}
+.card{background:#fff;border:1px solid #F09818;border-radius:14px;padding:18px}
+.card h2{margin:0 0 4px;font-size:16px;color:#00458A}
+.card .sub{margin:0 0 14px;font-size:13px;color:#3E5A78}
+label,.lab{display:block;font-size:13px;font-weight:600;margin:14px 0 6px;color:#E08A0C}
+input[type=text],select,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid #B7C9DC;background:#F4F8FC;color:#102033;font:600 15px Mont,Arial}
+input::placeholder,textarea::placeholder{color:#6D849C;font-weight:500}
 textarea{min-height:84px;resize:vertical;font-weight:500}
 .opts{display:grid;gap:8px}
-.opt{display:flex;gap:10px;align-items:flex-start;font-size:14px;font-weight:500;color:#fff;margin:0;padding:10px 12px;border:1px solid #2a4a63;border-radius:10px;cursor:pointer}
-.opt input{margin-top:3px;accent-color:#F59E1B}
+.opt{display:flex;gap:10px;align-items:flex-start;font-size:14px;font-weight:500;color:#102033;margin:0;padding:10px 12px;border:1px solid #B7C9DC;background:#F4F8FC;border-radius:10px;cursor:pointer}
+.opt input{margin-top:3px;accent-color:#F09818}
 .stars{display:flex;gap:6px}
-.stars button{background:#07131D;border:1px solid #2a4a63;color:#8ea3b5;width:48px;height:48px;border-radius:10px;font:700 18px Mont,Arial;cursor:pointer}
-.stars button.on{background:#F59E1B;color:#07131D;border-color:#F59E1B}
+.stars button{background:#F4F8FC;border:1px solid #B7C9DC;color:#00458A;width:48px;height:48px;border-radius:10px;font:700 18px Mont,Arial;cursor:pointer}
+.stars button.on{background:#F09818;color:#00356C;border-color:#F09818}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:640px){.row{grid-template-columns:1fr}}
-button.main{margin-top:18px;padding:13px 20px;border:0;border-radius:10px;font:700 15px Mont,Arial;cursor:pointer;background:#F59E1B;color:#07131D}
-button.alt{background:#034783;color:#fff}
+button.main{margin-top:18px;padding:13px 20px;border:0;border-radius:10px;font:700 15px Mont,Arial;cursor:pointer;background:#F09818;color:#00356C}
+button.alt{background:#00458A;color:#fff}
 .btns{display:flex;gap:10px;flex-wrap:wrap}
-.err{color:#ff9d8a;font-size:13px;margin-top:10px;min-height:18px}
-.note{font-size:12px;color:#8ea3b5;margin-top:10px}
+.err{color:#B42318;font-size:13px;margin-top:10px;min-height:18px}
+.note{font-size:12px;color:#3E5A78;margin-top:10px}
 canvas{width:100%;height:auto;background:#fff;border-radius:8px;display:block}
 .hp{position:absolute;left:-9999px}
-.ok{background:#12372a;color:#b9f3d2;border-radius:10px;padding:10px 14px;font-size:14px;font-weight:600}
+.ok{background:#E7F6EE;color:#0F6B3C;border-radius:10px;padding:10px 14px;font-size:14px;font-weight:600}
 [hidden]{display:none!important}
 </style></head><body>
-<header><h1>TechX Uganda 2026 <span>Participant Certificate</span></h1>
+<header><img class="logo" src="assets/logo.png" alt="IEEE CS SYP TechX"><h1>TechX Uganda 2026 <span>Participant Certificate</span></h1>
 <p class="s">Share your feedback, then download your certificate.</p></header>
 <main>
 <section class="card" id="formCard">
